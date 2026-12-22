@@ -1,0 +1,9 @@
+spring:
+ application:
+  name: HomePractice
+
+ datasource:
+  driver-class-name: oracle.jdbc.OracleDriver
+  url: jdbc:oracle:thin:@localhost:1521/XEPDB1
+  username: studyDB
+  password: 1234
